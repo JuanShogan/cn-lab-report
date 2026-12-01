@@ -3,3 +3,9 @@
 *.docx
 ~$*
 .DS_Store
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+uv.lock

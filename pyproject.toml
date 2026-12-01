@@ -1,0 +1,19 @@
+[project]
+name = "cn-lab-report"
+version = "2.0.0"
+description = "中文实验报告写作技能与零依赖 Word/OMML 排版工具集"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "python-docx>=1.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
